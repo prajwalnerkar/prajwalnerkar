@@ -2,7 +2,7 @@
 
 ### Software Engineer | Full-Stack Developer | Mobile App Developer | Data Engineer
 
-Software Engineer Trainee @ Quadyster · Nagpur, India · Open to Opportunities
+Software Engineer Trainee @ Quadyster · Maharashtra, India · Open to Opportunities
 
 ---
 
