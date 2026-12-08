@@ -188,13 +188,7 @@ Working across full-stack software development, AWS cloud architecture, and data
 - Generative AI and LLM-powered applications.
 - Building practical software products.
 
----
 
-## 📊 GitHub Stats
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=prajwalnerkar&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=prajwalnerkar&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
@@ -206,7 +200,7 @@ Interested in collaborating on full-stack applications, mobile development, data
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/prajwal-nerkar)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/prajwalnerkar)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)](https://prajwalnerkar.app)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=flat&logo=vercel&logoColor=white)]([https://prajwalnerkar.app](https://prajwalnerkar.netlify.app/))
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=flat&logo=gmail&logoColor=white)](mailto:prajwalnerkar0@gmail.com)
 
 📍 Nagpur, Maharashtra, India
